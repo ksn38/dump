@@ -8,13 +8,13 @@ today = date.today().strftime("%y%m%d")
 yesterday = date.today() - timedelta(1)
 yesterday = yesterday.strftime("%y%m%d")
 
-files = os.listdir("D:\\Temp")
+files = os.listdir("./")
 
 telegrams = []
 for f in files:
     if re.search(today, f) or re.search(yesterday, f):
         print(f)
-        telegrams.extend(open("D:\\Temp\\" + f, 'r').read().replace('\n', ' ').split('='))
+        telegrams.extend(open("./" + f, 'r').read().replace('\n', ' ').split('='))
 
 indexes = ['Ветлуга', 'Шахунья', 'Красные Баки', 'Воскресенское', 'Семенов', 'Волжская Гмо', 'Дзержинск', \
 'Нижний Новгород', 'Нижний Новгород (АМСГ)', 'Лысково', 'Павлово', 'Выкса', 'Дальнее Константиново', 'Арзамас', \
