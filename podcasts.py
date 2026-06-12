@@ -52,12 +52,12 @@ def podbean(*args):
             
 mave('https://skillboxcode.mave.digital/', 'https://introvertnakuhne.mave.digital/', 'https://gostudy.mave.digital/', \
 'https://economicsoutloud.mave.digital/', 'https://mlpodcast.mave.digital/', 'https://krasnayakomnata.mave.digital/')
-podbean('https://learnpython.podbean.com/', 'https://podcast.itbeard.com/', 'https://www.podbean.com/podcast-detail/2y4gr-6dda/Radiolab-Podcast', \
+'''podbean('https://learnpython.podbean.com/', 'https://podcast.itbeard.com/', 'https://www.podbean.com/podcast-detail/2y4gr-6dda/Radiolab-Podcast', \
         'https://www.podbean.com/podcast-detail/4u7eq-182c10/The-Rachman-Review-Podcast', \
         'https://www.podbean.com/podcast-detail/2dcw3-5d2c8/Археология-Podcast', \
         'https://www.podbean.com/podcast-detail/g574s-69566/Цитаты-Свободы-Podcast', \
         'https://www.podbean.com/podcast-detail/832bf-5fab8/Newочём-Podcast', \
-        'https://www.podbean.com/podcast-detail/qcij9-31b241/Берлинский-центр-Карнеги-|-Аудио-Podcast')
+        'https://www.podbean.com/podcast-detail/qcij9-31b241/Берлинский-центр-Карнеги-|-Аудио-Podcast')'''
 df = pd.DataFrame({"title": title, "date": date, "url": url}).sort_values('date', ascending=False)
 df.head(30).to_html("podcasts.html", encoding="utf-8", index=False, render_links=True)
 
